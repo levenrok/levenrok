@@ -1,7 +1,7 @@
 # Hi there, I'm Leven Rochana! 👋
 
 > [!NOTE]
-> I'm a "Digital Architect" who loves building **Web Apps** and **Tools**
+> I'm a "Digital Architect" who loves building **Applications** and **Tools**
 
 ## ⚔️ The Arsenal
 
@@ -9,15 +9,15 @@ _A collection of frameworks, libraries, and tools I use to build my creations._
 
 ### Front-end
 
-![levenrok's Arsenal for Front-end](https://skillicons.dev/icons?i=svelte,astro,nextjs,tailwind)
+![levenrok's Arsenal for Front-end](https://skillicons.dev/icons?i=nextjs,react,tailwind)
 
 ### Back-end
 
-![levenrok's Arsenal for Back-end](https://skillicons.dev/icons?i=nodejs,bun,postgres,redis)
+![levenrok's Arsenal for Back-end](https://skillicons.dev/icons?i=nodejs,postgres)
 
-### Infrastructure
+### Miscellaneous
 
-![levenrok's Arsenal for Infrastructure](https://skillicons.dev/icons?i=docker,vercel)
+![levenrok's Miscellaneous Arsenal](https://skillicons.dev/icons?i=git,bash,docker)
 
 ---
 
@@ -27,15 +27,15 @@ _The languages I speak fluently to machines._
 
 ### Primary
 
-![levenrok's Primary Dialects](https://skillicons.dev/icons?i=c,js,ts)
+![levenrok's Primary Dialects](https://skillicons.dev/icons?i=c,go,js,ts)
 
 ### Secondary
 
-![levenrok's Secondary Dialects](https://skillicons.dev/icons?i=bash)
+![levenrok's Secondary Dialects](https://skillicons.dev/icons?i=rust)
 
 ### In-Progress
 
-![levenrok's In-Progress Dialects](https://skillicons.dev/icons?i=zig,rust)
+![levenrok's In-Progress Dialects](https://skillicons.dev/icons?i=nim)
 
 ---
 
@@ -43,10 +43,9 @@ _The languages I speak fluently to machines._
 
 _Active projects showing my skills in practice._
 
-| Project                                               | Focus                         | Stack     |
-| :---------------------------------------------------- | :---------------------------- | :-------- |
-| [**Mimir**](https://github.com/levenrok/mimir)        | Low-level programming         | C, SQLite |
-| [**NixOS Config**](https://github.com/levenrok/nixos) | Reproducible dev environments | Nix, Bash |
+| Project                                               | Focus                                | Stack     |
+| ----------------------------------------------------- | ------------------------------------ | --------- |
+| [**PseuGo**](https://github.com/levenrok/pseugo)      | Understanding Compilers/Interpreters | Go        |
 
 ---
 
