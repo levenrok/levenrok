@@ -9,15 +9,15 @@ _A collection of frameworks, libraries, and tools I use to build my creations._
 
 ### Front-end
 
-![levenrok's Arsenal for Front-end](https://skillicons.dev/icons?i=nextjs,react,tailwind)
+![levenrok's Arsenal for Front-end](https://go-skill-icons.vercel.app/api/icons?i=nextjs,react,tailwind)
 
 ### Back-end
 
-![levenrok's Arsenal for Back-end](https://skillicons.dev/icons?i=nodejs,postgres)
+![levenrok's Arsenal for Back-end](https://go-skill-icons.vercel.app/api/icons?i=nodejs,postgres)
 
 ### Miscellaneous
 
-![levenrok's Miscellaneous Arsenal](https://skillicons.dev/icons?i=git,bash,docker)
+![levenrok's Miscellaneous Arsenal](https://go-skill-icons.vercel.app/api/icons?i=git,bash,docker)
 
 ---
 
@@ -27,15 +27,15 @@ _The languages I speak fluently to machines._
 
 ### Primary
 
-![levenrok's Primary Dialects](https://skillicons.dev/icons?i=c,go,js,ts)
+![levenrok's Primary Dialects](https://go-skill-icons.vercel.app/api/icons?i=c,go,js,ts)
 
 ### Secondary
 
-![levenrok's Secondary Dialects](https://skillicons.dev/icons?i=rust)
+![levenrok's Secondary Dialects](https://go-skill-icons.vercel.app/api/icons?i=rust)
 
 ### In-Progress
 
-![levenrok's In-Progress Dialects](https://skillicons.dev/icons?i=nim)
+![levenrok's In-Progress Dialects](https://go-skill-icons.vercel.app/api/icons?i=nim,gleam)
 
 ---
 
